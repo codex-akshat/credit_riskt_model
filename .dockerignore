@@ -1,0 +1,12 @@
+.git
+.github
+.venv
+.venv-*
+venv
+myenv
+__pycache__
+.pytest_cache
+.vscode
+.idea
+*.csv
+*.ipynb
